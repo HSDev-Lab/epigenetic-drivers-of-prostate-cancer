@@ -1,0 +1,23 @@
+# This release tracks scripts and documentation only.
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/R/
+!/Main_Figures/
+!/Supp_Figures/
+!/Methyaltion/
+!/cfDNA/
+!/scRNA/
+!/spatial_transcriptomics/
+!/R/*.R
+!/Main_Figures/*.R
+!/Supp_Figures/*.R
+!/Methyaltion/*.R
+!/Methyaltion/*.py
+!/cfDNA/*.R
+!/scRNA/*.R
+!/spatial_transcriptomics/*.R
+# Locally supplied research helpers must be reviewed before sharing.
+/Methyaltion/methylation_helpers.py
+/Methyaltion/shared_data.R
